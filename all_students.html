@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Students</title>
+    <link rel="stylesheet" href="warden-common.css">
+</head>
+
+<body>
+
+<div id="main">
+    Hostel Leave & Fee Management
+    <span class="top-right">
+        Warden Panel |
+        <a href="warden_logout.html" style="color:white;">Logout</a>
+    </span>
+</div>
+
+<div class="sidebar">
+    <a href="warden.html" class="content">Dashboard</a>
+    <a href="pending_req.html" class="content">Pending Requests</a>
+    <a href="all_students.html" class="content active">All Students</a>
+    <a href="fee_report.html" class="content">Generate Fee Report</a>
+    <a href="warden_logout.html" class="content">Logout</a>
+</div>
+
+<div class="main-content">
+    <h2>All Students</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Total Leaves</th>
+                <th>Approved Leaves</th>
+                <th>Total Chargeable Days</th>
+                <th>Current Fee</th>
+            </tr>
+        </thead>
+        <tbody id="studentsTable"></tbody>
+    </table>
+</div>
+
+<script src="js/all_students.js"></script>
+
+</body>
+</html>

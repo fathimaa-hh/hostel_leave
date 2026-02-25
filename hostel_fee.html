@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Fee</title>
+    <link rel="stylesheet" href="hostel_fee.css">
+</head>
+<body id="main-body">
+
+    <div class="navbar">
+        <div>Hostel Leave & Fee Management</div>
+    </div>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <a href="student.html">Dashboard</a>
+            <a href="apply_leave.html">Apply Leave</a>
+            <a href="leave_history.html">Leave History</a>
+            <a href="hostel_fee.html">Hostel Fee</a>
+            <a href="profile.html">Profile</a>
+            <a href="student_logout.html">Logout</a>
+        </div>
+
+        <div class="main">
+            <h2>Hostel Fee Summary</h2>
+
+            <div class="fee-row">
+                <span>Full Leave Days:</span>
+                <span id="fullDays">0</span>
+            </div>
+
+            <div class="fee-row">
+                <span>Half Leave Days:</span>
+                <span id="halfDays">0</span>
+            </div>
+
+            <div class="fee-row">
+                <span>Total Chargeable Days:</span>
+                <span id="totalDays">0</span>
+            </div>
+
+            <div class="fee-row">
+                <span>Daily Rate:</span>
+                <span>₹150</span>
+            </div>
+
+            <div class="total-amount">
+                TOTAL PAYABLE AMOUNT: ₹<span id="amount">0</span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/fee.js"></script>
+</body>
+</html>

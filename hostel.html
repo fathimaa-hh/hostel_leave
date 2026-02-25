@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Management</title>
+    <link rel="stylesheet" href="hostel.css">
+</head>
+
+<body>
+
+    <div class="body-color">
+
+        <div class="left-section">
+            <h1 id="text1">Hostel Management System</h1>
+        </div>
+
+        <div class="right-section">
+            <div class="box">
+
+                <form id="loginForm">
+
+                    <!-- ROLE SELECT -->
+                    <select id="role" class="input-sizee" required>
+                        <option value="Student">Student</option>
+                        <option value="Warden">Warden</option>
+                    </select>
+                    <br><br>
+
+                    <!-- STUDENT SECTION -->
+                    <div id="studentFields">
+
+                        <input type="text" id="studentId"
+                            placeholder="Student ID (e.g. S101)"
+                            class="input-size" required><br><br>
+
+                        <input type="text" id="name"
+                            placeholder="Full Name"
+                            class="input-size" required><br><br>
+
+                        <input type="text" id="department"
+                            placeholder="Department"
+                            class="input-size" required><br><br>
+
+                        <input type="text" id="year"
+                            placeholder="Year"
+                            class="input-size" required><br><br>
+
+                        <input type="text" id="phone"
+                            placeholder="Phone Number"
+                            class="input-size" required><br><br>
+
+                    </div>
+
+                    <!-- WARDEN PASSWORD -->
+                    <div id="wardenField" style="display:none;">
+                        <input type="password" id="wardenPassword"
+                            placeholder="Enter Warden Password"
+                            class="input-size"><br><br>
+                    </div>
+
+                    <input type="submit" value="Log in" class="login">
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/login.js"></script>
+
+</body>
+</html>

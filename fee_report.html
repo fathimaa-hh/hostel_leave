@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generate Fee Report</title>
+    <link rel="stylesheet" href="warden-common.css">
+</head>
+
+<body>
+
+<div id="main">
+    Hostel Leave & Fee Management
+    <span class="top-right">
+        Warden Panel |
+        <a href="warden_logout.html" style="color:white;">Logout</a>
+    </span>
+</div>
+
+<div class="sidebar">
+    <a href="warden.html" class="content">Dashboard</a>
+    <a href="pending_req.html" class="content">Pending Requests</a>
+    <a href="all_students.html" class="content">All Students</a>
+    <a href="fee_report.html" class="content active">Generate Fee Report</a>
+    <a href="warden_logout.html" class="content">Logout</a>
+</div>
+
+<div class="main-content">
+    <h2>Generate Hostel Fee Report</h2>
+
+    <div class="report-card">
+        <form id="reportForm">
+            <label>Select Month:</label>
+            <input type="month" id="reportMonth" required>
+
+            <button type="submit" class="generate-btn">
+                Generate Report
+            </button>
+        </form>
+    </div>
+
+    <br>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Total Chargeable Days</th>
+                <th>Total Fee</th>
+            </tr>
+        </thead>
+        <tbody id="feeReportTable"></tbody>
+    </table>
+
+</div>
+
+<script src="js/fee_report.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* ===== HEADER ===== */
+#main {
+    width: 100%;
+    height: 40px;
+    background-color: #1f2937;
+    color: white;
+    font-size: 22px;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 222px;
+    height: 100vh;
+    background-color: #111827;
+    float: left;
+}
+
+.content {
+    display: block;
+    color: white;
+    height: 45px;
+    padding-left: 20px;
+    font-size: 18px;
+    padding-top: 12px;
+    text-decoration: none;
+}
+
+.content:hover {
+    background-color: #374151;
+}
+
+/* ===== MAIN CONTENT ===== */
+.apply-container {
+    margin-left: 222px;
+    padding: 30px;
+}
+
+.heading {
+    margin-bottom: 20px;
+}
+
+/* ===== FORM CARD ===== */
+.apply-card {
+    background: white;
+    width: 1018px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.apply-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.apply-card label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.apply-card input,
+.apply-card select,
+.apply-card textarea {
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.apply-card textarea {
+    height: 80px;
+    resize: none;
+}
+
+.apply-card button {
+    margin-top: 25px;
+    height: 45px;
+    width: 220px;
+    background-color: #0866ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.apply-card button:hover {
+    background-color: #0552cc;
+}

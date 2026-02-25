@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+    <!-- Top Header -->
+    <div id="main">
+        Hostel Leave & Fee Management
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <a href="student.html" class="content">Dashboard</a>
+        <a href="apply_leave.html" class="content">Apply Leave</a>
+        <a href="leave_history.html" class="content">Leave History</a>
+        <a href="hostel_fee.html" class="content">Hostel Fee</a>
+        <a href="profile.html" class="content active">Profile</a>
+        <a href="student_logout.html" class="content">Logout</a>
+    </div>
+
+    <!-- Profile Content -->
+    <div class="profile-container">
+        
+        <h2 class="heading">My Profile</h2>
+
+        <div class="profile-card">
+            <p><strong>Student ID:</strong> <span id="p_id"></span></p>
+            <p><strong>Name:</strong> <span id="p_name"></span></p>
+            <p><strong>Department:</strong> <span id="p_dept"></span></p>
+            <p><strong>Year:</strong> <span id="p_year"></span></p>
+            <p><strong>Phone:</strong> <span id="p_phone"></span></p>
+        </div>
+
+    </div>
+
+    <script src="js/profile.js"></script>
+
+</body>
+</html>

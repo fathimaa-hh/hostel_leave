@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Warden Dashboard</title>
+    <link rel="stylesheet" href="warden.css">
+</head>
+<body>
+
+    <!-- Top Header -->
+    <div id="main">
+        Hostel Leave & Fee Management
+        <span class="top-right">
+            Warden Panel | 
+            <a href="warden_logout.html" style="color:white;">Logout</a>
+        </span>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <a href="warden.html" class="content">Dashboard</a>
+        <a href="pending_req.html" class="content">Pending Requests</a>
+        <a href="all_students.html" class="content">All Students</a>
+        <a href="fee_report.html" class="content">Generate Fee Report</a>
+        <a href="warden_logout.html" class="content">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <h2 class="heading">Warden Dashboard</h2>
+
+        <!-- Cards -->
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <p class="big-number" id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Requests</h3>
+                <p class="big-number" id="pendingCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Approved Requests</h3>
+                <p class="big-number" id="approvedCount">0</p>
+            </div>
+
+        </div>
+
+        <!-- Leave Requests Table -->
+        <h3 class="heading">All Leave Requests</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Type</th>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Reason</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="wardenTable"></tbody>
+        </table>
+
+    </div>
+
+    <script src="js/warden.js"></script>
+
+</body>
+</html>

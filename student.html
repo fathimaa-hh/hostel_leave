@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+
+<body>
+
+    <div id="main">Hostel Leave & Fee Management</div>
+
+    <div class="sidebar">
+        <a href="student.html" class="content">Dashboard</a>
+        <a href="apply_leave.html" class="content">Apply Leave</a>
+        <a href="leave_history.html" class="content">Leave History</a>
+        <a href="hostel_fee.html" class="content">Hostel Fee</a>
+        <a href="profile.html" class="content">Profile</a>
+        <a href="student_logout.html" class="content">Logout</a>
+    </div>
+
+    <h2 class="heading">Student Dashboard</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Total Leaves Taken</h3>
+            <p style="font-size:30px;"><b id="totalLeaves">0</b></p>
+        </div>
+
+        <div class="card">
+            <h3>Pending Requests</h3>
+            <p style="font-size:30px;"><b id="pendingLeaves">0</b></p>
+        </div>
+
+        <div class="card">
+            <h3>Total Stay Days</h3>
+            <p style="font-size:30px;"><b id="totalDays">0</b></p>
+        </div>
+
+        <div class="card">
+            <h3>Current Hostel Fee</h3>
+            <p style="font-size:30px;"><b id="totalFee">₹0</b></p>
+        </div>
+
+    </div>
+
+    <h3 class="heading">Recent Leave Requests</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>From</th>
+                <th>To</th>
+                <th>Type</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="recentTable"></tbody>
+    </table>
+
+    <script src="js/student.js"></script>
+
+</body>
+</html>

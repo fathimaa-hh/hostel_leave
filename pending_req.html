@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pending Requests</title>
+    <link rel="stylesheet" href="warden-common.css">
+</head>
+<body>
+
+<div id="main">
+    Hostel Leave & Fee Management
+    <span class="top-right">
+        Warden Panel | 
+        <a href="warden_logout.html" style="color:white;">Logout</a>
+    </span>
+</div>
+
+<div class="sidebar">
+    <a href="warden.html" class="content">Dashboard</a>
+    <a href="pending_req.html" class="content active">Pending Requests</a>
+    <a href="all_students.html" class="content">All Students</a>
+    <a href="fee_report.html" class="content">Generate Fee Report</a>
+    <a href="warden_logout.html" class="content">Logout</a>
+</div>
+
+<div class="main-content">
+    <h2>Pending Leave Requests</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Type</th>
+                <th>From</th>
+                <th>To</th>
+                <th>Reason</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="pendingTable"></tbody>
+    </table>
+</div>
+
+<script src="js/pending_req.js"></script>
+
+</body>
+</html>

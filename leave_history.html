@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leave History</title>
+    <link rel="stylesheet" href="leave_history.css">
+</head>
+<body>
+
+    <!-- Top Header -->
+    <div id="main">
+        Hostel Leave & Fee Management
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <a href="student.html" class="content">Dashboard</a>
+        <a href="apply_leave.html" class="content">Apply Leave</a>
+        <a href="leave_history.html" class="content active">Leave History</a>
+        <a href="hostel_fee.html" class="content">Hostel Fee</a>
+        <a href="profile.html" class="content">Profile</a>
+        <a href="student_logout.html" class="content">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="history-container">
+
+        <h2 class="heading">Leave History</h2>
+
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>From</th>
+                        <th>To</th>
+                        <th>Type</th>
+                        <th>Reason</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="leaveTable"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="js/leave_history.js"></script>
+</body>
+</html>

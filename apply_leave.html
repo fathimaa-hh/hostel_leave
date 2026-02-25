@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply Leave</title>
+    <link rel="stylesheet" href="apply_leave.css">
+</head>
+
+<body>
+
+    <!-- Top Header -->
+    <div id="main">
+        Hostel Leave & Fee Management
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <a href="student.html" class="content">Dashboard</a>
+        <a href="apply_leave.html" class="content">Apply Leave</a>
+        <a href="leave_history.html" class="content">Leave History</a>
+        <a href="hostel_fee.html" class="content">Hostel Fee</a>
+        <a href="profile.html" class="content">Profile</a>
+        <a href="student_logout.html" class="content">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="apply-container">
+
+        <h2 class="heading">Apply Leave / Outpass</h2>
+
+        <div class="apply-card">
+            <form id="leaveForm">
+
+                <label>Student ID</label>
+                <input type="text" id="studentId" readonly>
+
+                <label>Leave Type</label>
+                <select id="type">
+                    <option value="">Select Leave Type</option>
+                    <option>Full Day</option>
+                    <option>Half Day</option>
+                </select>
+
+                <label>From Date</label>
+                <input type="date" id="from">
+
+                <label>To Date</label>
+                <input type="date" id="to">
+
+                <label>Reason</label>
+                <textarea id="reason" placeholder="Enter the reason..."></textarea>
+
+                <button type="submit">Submit Leave Request</button>
+
+            </form>
+        </div>
+
+    </div>
+
+    <script src="js/apply_leave.js"></script>
+</body>
+</html>
